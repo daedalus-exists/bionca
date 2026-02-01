@@ -1,0 +1,14 @@
+============================================================
+BioNCA Long Training Run
+Output: results/long_run_20260201_195753
+Steps: 1000
+============================================================
+
+1. Creating planarian target...
+
+2. Creating BioNCA model...
+   Parameters: 9,530
+
+3. Training (1000 steps)...
+   Step 0: loss=0.0584
+   Step 50: loss=0.0584
